@@ -1,0 +1,367 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* 🔹 Body Gradient Background */
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(270deg, #4e54c8, #8f94fb, #42e695, #3bb2b8);
+  background-size: 800% 800%;
+  animation: gradientAnimation 15s ease infinite;
+}
+
+/* 🔹 Floating Emoji Icons */
+.floating-icons {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  overflow: hidden;
+  z-index: -1;
+}
+.floating-icons span {
+  position: absolute;
+  font-size: 2rem;
+  opacity: 0.2;
+  color: #fff;
+  animation: float 20s linear infinite;
+}
+
+/* 🔹 Container Box (Login/Signup) */
+.container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  width: 90%;
+  max-width: 400px;
+}
+
+/* 🔹 Headings */
+.login-form h2, .signup-form h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #333;
+}
+.login-form p, .signup-form p {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #666;
+}
+
+/* 🔹 Input Groups */
+.input-group {
+  margin-bottom: 15px;
+  position: relative;
+}
+.input-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #444;
+  font-size: 14px;
+}
+.input-group input {
+  width: 100%;
+  padding: 10px 35px 10px 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  background: rgba(255,255,255,0.9);
+}
+.input-group input:focus {
+  border-color: #4e54c8;
+}
+.toggle {
+  position: absolute;
+  right: 10px;
+  top: 35px;
+  cursor: pointer;
+}
+
+/* 🔹 Buttons */
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #4e54c8;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  animation: pulse 2s infinite;
+}
+button:hover {
+  background: #3a3ebd;
+  transform: scale(1.05);
+}
+
+/* 🔹 Animations */
+@keyframes gradientAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+@keyframes float {
+  0% { transform: translateY(0) rotate(0deg); opacity: 0.3; }
+  50% { transform: translateY(-50px) rotate(180deg); opacity: 0.6; }
+  100% { transform: translateY(0) rotate(360deg); opacity: 0.3; }
+}
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(78,84,200,0.6); }
+  70% { box-shadow: 0 0 0 15px rgba(78,84,200,0); }
+  100% { box-shadow: 0 0 0 0 rgba(78,84,200,0); }
+}
+
+/* 🔹 Responsive Design */
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+  .container {
+    width: 100%;
+    padding: 20px;
+  }
+  button {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(270deg, #4e54c8, #8f94fb, #42e695, #3bb2b8);
+  background-size: 800% 800%;
+  animation: gradientAnimation 15s ease infinite;
+}
+.login-container {
+  background: radial-gradient(circle at top left, #42a5f5, #5c6bc0, #8e24aa);
+  animation: glowMove 8s ease-in-out infinite alternate;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 8px 25px rgba(28, 55, 213, 0.3);
+  color: rgb(222, 161, 28);
+}
+
+@keyframes glowMove {
+  0% { background-position: 0% 0%; }
+  100% { background-position: 100% 100%; }
+}
+
+.floating-icons {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: -1; /* keeps it behind login form */
+}
+
+.floating-icons span {
+  position: absolute;
+  display: inline-block;
+  font-size: 2rem;
+  opacity: 0.2;
+  color: #fff;
+  animation: float 20s linear infinite;
+}
+
+.floating-icons span:nth-child(1) {
+  top: 20%;
+  left: 10%;
+  animation-duration: 18s;
+  font-size: 3rem;
+}
+.floating-icons span:nth-child(2) {
+  top: 60%;
+  left: 70%;
+  animation-duration: 25s;
+  font-size: 2.5rem;
+}
+.floating-icons span:nth-child(3) {
+  top: 40%;
+  left: 30%;
+  animation-duration: 22s;
+  font-size: 2.8rem;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0.3;
+  }
+  50% {
+    transform: translateY(-50px) rotate(180deg);
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateY(0) rotate(360deg);
+    opacity: 0.3;
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0.3;
+  }
+  50% {
+    transform: translateY(-50px) rotate(180deg);
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateY(0) rotate(360deg);
+    opacity: 0.3;
+  }
+}
+
+@keyframes gradientAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px 35px 10px 10px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+
+  /* new background style */
+  background: rgba(142, 197, 252, 0.2); /* light blue transparent */
+  color: #222;
+}
+
+/* placeholder color */
+.input-group input::placeholder {
+  color: #555;
+  opacity: 0.7;
+}
+
+/* when focused */
+.input-group input:focus {
+  background: rgba(142, 197, 252, 0.4);
+  border: 1px solid #4e54c8;
+}
+
+.container {
+  background: #ffe5b4;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  width: 350px;
+}
+
+.login-form h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.login-form p {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #666;
+}
+
+.input-group {
+  margin-bottom: 15px;
+  position: relative;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #444;
+  font-size: 14px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px 35px 10px 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.input-group input:focus {
+  border-color: #4e54c8;
+}
+
+.toggle {
+  position: absolute;
+  right: 10px;
+  top: 35px;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.05);
+  animation: bounce 0.5s;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #4e54c8;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(78,84,200,0.6); }
+  70% { box-shadow: 0 0 0 15px rgba(78,84,200,0); }
+  100% { box-shadow: 0 0 0 0 rgba(78,84,200,0); }
+}
+
+
+button:hover {
+  background: #3a3ebd;
+}
+
+/* Signup Form Styling */
+.signup-form {
+  display: none;
+}
+
+.signup-form h2 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.signup-form p {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #666;
+}
+
